@@ -6,3 +6,5 @@ It provides many tools and scripts to improve efficiency and quality of life whi
 
 ## Get Started
 Installation instructions can be found [here](https://github.com/jedypod/nuke-config).
+
+[test](doc-script-find_replace)
