@@ -1,10 +1,10 @@
 **DOCS**
-* Scripts
-  + DAG
-  + Anchor
-  + Labeler
-  + Backdropper
-  + Find Replace
-* Nodes
-  + PlanarProjection
-  + ReGrain
+- Scripts
+  - [DAG](doc-script-dag)
+  - [Anchor](doc-script-anchor)
+  - [Labeler](doc-script-labeler)
+  - [Backdropper](doc-script-backdropper)
+  - [Find Replace](doc-script-find_replace)
+- Nodes
+  - PlanarProjection
+  - ReGrain
