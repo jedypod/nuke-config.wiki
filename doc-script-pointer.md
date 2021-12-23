@@ -1,6 +1,6 @@
 ## Pointer
-![Anchor / Pointer](images/dag.anchor_pointer.gif)
-- `alt+t`: Create anchor pointer set
+![Pointer Demo 1](images/Pointer1.gif)
+- Create a Pointer node
 
 #### Context is Key
 There are certain circumstances where you need access to one input to a Nuke script in many places.
@@ -40,7 +40,7 @@ After a whole lot of experimentation I found an interesting hack. There's a spec
 It turns out if you put a python expression in there that executes some code but doesn't return a string, it will still execute. And it executes after the node is created, so you have the ability to control the input connections. And the cool thing is it only executes once when drawing the node in the dag. I've done a couple tests with several hundred copies of a pointer and once they have all loaded it doesn't slow down the script. This is not the case with Stamps.
 
 #### How do you use it?
-- `alt+t`: Create an anchor/pointer set on the selected node(s). If there is one selected node, you'll be given a prompt to enter the title. A title will be auto-calculated for you, but you can change it to suite your needs. The pointer and anchor will both be colored the same as your anchor node as well so it's easy to distinguish Roto nodes from Cameras from Reads for example.
+- Create a Pointer node. If there is one selected node, you'll be given a prompt to enter the title. A title will be auto-calculated for you, but you can change it to suite your needs. The pointer and anchor will both be colored the same as your anchor node as well so it's easy to distinguish Roto nodes from Cameras from Reads for example.
 
 ![Anchor Node UI](images/screenshot_anchor_ui.png)
 
