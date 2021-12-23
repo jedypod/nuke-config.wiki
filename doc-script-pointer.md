@@ -1,4 +1,4 @@
-# Pointer
+# [Pointer](../tree/master/ToolSets/Other/Pointer.nk)
 ![Pointer Demo 1](images/Pointer1.gif)
 
 - A node which automatically reconnects itself to a target. Lightweight, efficient, and self-contained.
