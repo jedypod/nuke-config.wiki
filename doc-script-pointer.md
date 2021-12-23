@@ -1,4 +1,4 @@
-## Anchor / Pointer
+## Pointer
 ![Anchor / Pointer](images/dag.anchor_pointer.gif)
 - `alt+t`: Create anchor pointer set
 
