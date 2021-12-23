@@ -2,7 +2,7 @@
 ### [Installation](doc-install)
 ### [Scripts](scripts)
   - [DAG](doc-script-dag)
-  - [pointer](doc-script-pointer)
+  - [Pointer](doc-script-pointer)
   - [Labeler](doc-script-labeler)
   - [Backdropper](doc-script-backdropper)
   - [Find Replace](doc-script-find_replace)
