@@ -1,4 +1,4 @@
-## Backdropper
+## [Backdropper](../tree/master/python/nuketools/backdropper.py)
 ![Backdropper](images/backdropper_01.gif)
 - `shift+b`: Show the Backdropper window.
 

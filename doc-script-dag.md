@@ -1,4 +1,4 @@
-# [DAG Module](../tree/master/tools/python/nuketools/dag.py)
+# [DAG Module](../tree/master/python/nuketools/dag.py)
 #### About
 This is a python module containing a lot of efficiency and convenience tools for interacting with Nuke's **D**irected **A**cyclic **G**raph: utilities for modifying moving and connecting nodes. The thing we do all day as compositors.
 

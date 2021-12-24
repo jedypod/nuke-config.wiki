@@ -1,4 +1,4 @@
-# Find Replace
+# [Find Replace](../tree/master/python/nuketools/find_replace.py)
 
 `Ctrl + /` - A useful tool for searching for specific strings or patterns and replacing them.
 
