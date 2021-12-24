@@ -11,7 +11,7 @@ Check out the table of contents in the side-bar at the right.
 
 Here's a rough overview of the organization. Nodes are in the `ToolSets` folder, organized by type. Python scripts are located in `scripts`, mostly in the `nuketools` module, with a few necessary exceptions.
 ```
-/cave/dev/github/nuke-config/nuke-config_dev
+$ tree -L 2 ~/dev/nuke-config
 ├── init.py
 ├── menu.py
 ├── scripts
