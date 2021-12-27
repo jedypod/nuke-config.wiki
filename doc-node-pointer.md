@@ -4,9 +4,10 @@ A node which automatically reconnects itself to a target. Lightweight, efficient
 You can use the **Create** button to create an anchor node with the specified target name.
 ![Pointer Demo 1](images/Pointer1.gif)
 
-Or you can use an existing node, or create the target node manually.
+If no target name is entered, you will be prompted to type a name. Note the color of the Pointer is taken from the topnode.
 ![Pointer Demo 1](images/Pointer2.gif)
 
+You can also use an existing node as a target, or create one manually.
 ![Pointer Demo 1](images/Pointer3.gif)
 
 # Context 
