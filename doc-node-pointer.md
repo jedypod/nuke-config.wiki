@@ -1,11 +1,14 @@
 # [Pointer](../tree/master/ToolSets/Other/Pointer.nk)
+A node which automatically reconnects itself to a target. Lightweight, efficient, and self-contained.
+
+You can use the **Create** button to create an anchor node with the specified target name.
 ![Pointer Demo 1](images/Pointer1.gif)
 
-- A node which automatically reconnects itself to a target. Lightweight, efficient, and self-contained.
-
+Or you can use an existing node, or create the target node manually.
 ![Pointer Demo 1](images/Pointer2.gif)
 
 ![Pointer Demo 1](images/Pointer3.gif)
+
 # Context 
 There are certain circumstances where you need access to one input to a Nuke script in many places.
 
