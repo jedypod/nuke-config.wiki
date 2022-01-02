@@ -6,3 +6,31 @@ It provides many tools and scripts to improve efficiency and quality of life whi
 
 ## Get Started
 Check out the table of contents in the side-bar at the right.
+
+# Contents
+
+Here's a rough overview of the organization. Nodes are in the `ToolSets` folder, organized by type. Python scripts are located in `scripts`, mostly in the `nuketools` module, with a few necessary exceptions.
+```
+$ tree -L 2 ~/dev/nuke-config
+├── init.py
+├── menu.py
+├── scripts
+│   ├── nuketools
+│   ├── Qt.py
+│   ├── shortcuteditor.py
+├── ToolSets
+│   ├── 3D
+│   ├── Channel
+│   ├── Color
+│   ├── Deep
+│   ├── Draw
+│   ├── Filter
+│   ├── Keyer
+│   ├── Lens
+│   ├── Merge
+│   ├── Other
+│   ├── templates
+│   ├── Time
+│   ├── Transform
+│   └── Write
+```
