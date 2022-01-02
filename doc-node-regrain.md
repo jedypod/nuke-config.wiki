@@ -110,7 +110,12 @@ First a quick tour of this simple comp I put together from a Tears of Steel plat
   - Switch the ReGrain output to **ngrain** to display the normalized grain.
   - Gain up and look at the grain. All grain should be about the same intensity.
   - If you spot an area of grain that is more intense or less intense: find that region in the curve. Adjust the curve up to reduce the grain intensity, or adjust it down to increase the grain intensity.
-- If for some reason you don't need the plate grain (say it's a full cg shot), you can create a **ReGrainSimple** node, and click the **Copy Curves to Selected** button to copy over your analysis curves. This creates a super minimal regrain node with the analyzed response curve, but without all the analysis and plate regrain nodes. Keeps your comp light!
+  - **Log analysis curve**  
+   If you have a tricky shot and need to tweak the grain intensity manually, there is also an option for remapping the grain intensity curve using a log function so that the points fall evenly in the 0-1 range. If you boost the sample steps to 2 or 3, fewer points will be created, so you'll have an easier time making adjustments.  
+  ![ReGrain log curves](images/regrain.logcurves.png)
+- **No Plate Grain**  
+  Sometimes you don't need to preserve plate grain in a shot. Maybe your shot has a big retime or scale-up. Maybe it's a full-cg shot. For these cases you don't need the complexity of the difference calculation.  
+  Create a **ReGrainSimple** node. Select it, then on your **ReGrain** node, click **Copy Curves to Selected**. This will copy over your settings to the simpler regrain node. Keeps your comp light!
 
 # Dev Notes
 In case you are curious how the analysis works, you can view the intensity slices if you expand the sampling parameters.
